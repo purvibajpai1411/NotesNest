@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>NotesNest - Colorful Notes App</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<!-- HEADER -->
+
+<header class="header">
+
+    <div class="logo">
+        🌈 NotesNest
+    </div>
+
+    <div class="header-actions">
+
+        <button id="themeToggle" class="theme-btn">
+            🌙
+        </button>
+
+        <button id="addNoteBtn" class="add-btn">
+            + New Note
+        </button>
+
+    </div>
+
+</header>
+
+<!-- SEARCH -->
+
+<section class="search-section">
+
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="🔍 Search notes..."
+    >
+
+    <select id="categoryFilter">
+
+        <option value="all">
+            All Categories
+        </option>
+
+        <option value="Study">
+            Study
+        </option>
+
+        <option value="Work">
+            Work
+        </option>
+
+        <option value="Personal">
+            Personal
+        </option>
+
+        <option value="Ideas">
+            Ideas
+        </option>
+
+    </select>
+
+</section>
+
+<!-- NOTES GRID -->
+
+<section id="notesContainer" class="notes-grid">
+
+    <!-- Notes appear here -->
+
+</section>
+
+<!-- EMPTY STATE -->
+
+<section id="emptyState" class="empty-state">
+
+    <h2>📝 No Notes Yet</h2>
+
+    <p>
+        Create your first colorful note and start organizing your ideas.
+    </p>
+
+</section>
+
+<!-- ADD / EDIT NOTE MODAL -->
+
+<div id="noteModal" class="modal">
+
+    <div class="modal-content">
+
+        <h2 id="modalTitle">
+            Add Note
+        </h2>
+
+        <input
+            type="text"
+            id="noteTitle"
+            placeholder="Note Title"
+            maxlength="60"
+        >
+
+        <textarea
+            id="noteContent"
+            placeholder="Write your note here..."
+            maxlength="1000"
+        ></textarea>
+
+        <div class="char-counter">
+            <span id="charCount">0</span>/1000
+        </div>
+
+        <select id="noteCategory">
+
+            <option value="Study">Study</option>
+            <option value="Work">Work</option>
+            <option value="Personal">Personal</option>
+            <option value="Ideas">Ideas</option>
+
+        </select>
+
+        <div class="color-picker">
+
+            <label>
+                <input type="radio" name="color" value="lavender" checked>
+                💜 Lavender
+            </label>
+
+            <label>
+                <input type="radio" name="color" value="blue">
+                💙 Blue
+            </label>
+
+            <label>
+                <input type="radio" name="color" value="mint">
+                💚 Mint
+            </label>
+
+            <label>
+                <input type="radio" name="color" value="peach">
+                🧡 Peach
+            </label>
+
+            <label>
+                <input type="radio" name="color" value="yellow">
+                💛 Yellow
+            </label>
+
+            <label>
+                <input type="radio" name="color" value="pink">
+                🩷 Pink
+            </label>
+
+        </div>
+
+        <div class="modal-actions">
+
+            <button id="saveNoteBtn" class="save-btn">
+                Save Note
+            </button>
+
+            <button id="cancelBtn" class="cancel-btn">
+                Cancel
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>
